@@ -94,7 +94,7 @@ Replace `/path/to/user.workspace-indicators` with this repository's local path.
 After the repository is published, install it with its repository URL:
 
 ```
-omarchy plugin add <repository-url> --enable
+omarchy plugin add https://github.com/Alsanea-Ala/omarchy-workspace-indicators.git --enable
 ```
 
 It lands in `~/.config/omarchy/plugins/user.workspace-indicators/`, named
