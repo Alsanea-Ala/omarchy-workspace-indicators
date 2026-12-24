@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "user.workspace-indicators",
+  "name": "Workspace indicators",
+  "version": "1.2.0",
+  "author": "SmartALB",
+  "license": "MIT",
+  "description": "Roman-numeral workspace indicators that fade out to a special-workspace label when a scratchpad is open.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Workspaces.qml"
+  },
+  "barWidget": {
+  "displayName": "Workspace indicators",
+    "description": "Workspace indicators in Roman numerals",
+    "category": "Compositor",
+    "aliases": [
+      "roman",
+      "latin",
+      "workspaces"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "left",
+    "defaults": {
+      "workspaceCount": 5,
+      "revealOccupied": true,
+      "dimEmpty": true,
+      "numberStyle": "roman",
+      "liquidGlass": true
+    },
+    "schema": [
+      {
+        "key": "workspaceCount",
+        "type": "integer",
+        "label": "Workspaces shown",
+        "defaultValue": 5,
+        "min": 1,
+        "max": 10,
+        "step": 1,
+        "description": "How many of this monitor's workspaces are always in the bar, from I upwards. 1 to 10."
+      },
+      {
+        "key": "revealOccupied",
+        "type": "boolean",
+        "label": "Reveal the ones beyond",
+        "defaultValue": true,
+        "description": "Also show a workspace past that count while it exists, so the one you are on is never missing from the bar."
+      },
+      {
+        "key": "dimEmpty",
+        "type": "boolean",
+        "label": "Dim the empty ones",
+        "defaultValue": true,
+        "description": "Fade workspaces holding no windows."
+      },
+      {
+        "key": "numberStyle",
+        "type": "enum",
+        "label": "Number style",
+        "options": ["roman", "english", "chinese"],
+        "defaultValue": "roman",
+        "description": "Label workspaces with Roman, English or Chinese numbers."
+      },
+      {
+        "key": "liquidGlass",
+        "type": "boolean",
+        "label": "Liquid glass",
+        "defaultValue": true,
+        "description": "Glass pill that flows to the current workspace."
+      }
+    ]
+  }
+}
